@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "Sweep runner (console)", "type": "debugpy", "request": "launch",
+      "program": "${workspaceFolder}/sweep_runner.py", "console": "integratedTerminal" },
+    { "name": "Cycle-level mode demo", "type": "debugpy", "request": "launch",
+      "program": "${workspaceFolder}/dma_controller_sim.py", "console": "integratedTerminal" },
+    { "name": "Streamlit dashboard", "type": "debugpy", "request": "launch",
+      "module": "streamlit", "args": ["run", "app.py"], "console": "integratedTerminal" }
+  ]
+}
